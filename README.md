@@ -1,12 +1,137 @@
-# React + Vite
+# Smart Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive task management application built while learning React.js. This project helps users organize daily tasks with an intuitive interface and demonstrates core React concepts such as components, state management, props, event handling, and CRUD operations.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📸 Preview
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## ✨ Features
+
+- Add new tasks
+- Mark tasks as completed
+- Delete tasks
+- Real-time UI updates
+- Clean and responsive design
+- React state management using Hooks
+- Beginner-friendly project structure
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Vite
+
+## 📂 Project Structure
+
+```text
+Smart-Task-Manager/
+├── public/
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Fathimaxyz/Smart-Task-Manager.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Smart-Task-Manager
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:5173
+```
+
+## 📚 What I Learned
+
+While building this project, I practiced:
+
+- React Components
+- JSX
+- Props
+- useState Hook
+- Event Handling
+- Conditional Rendering
+- List Rendering using map()
+- Basic Project Structure
+- State Updates and UI Re-rendering
+
+## 🎯 Future Improvements
+
+- [ ] Edit existing tasks
+- [ ] Task categories
+- [ ] Local Storage support
+- [ ] Due dates and reminders
+- [ ] Dark mode
+- [ ] Drag and drop functionality
+- [ ] Task filtering (Completed / Pending)
+- [ ] Backend integration
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+1. Fork the repository
+2. Create a feature branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to GitHub
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+## 👩‍💻 Author
+
+Afifa Fathima
+
+GitHub: https://github.com/Fathimaxyz
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a star on GitHub.
+
+## 📄 License
+
+This project is licensed under the MIT License.
